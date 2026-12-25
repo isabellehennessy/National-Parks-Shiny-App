@@ -10,7 +10,7 @@
 #   3. Seasonality     - which months are busiest
 #   4. Fastest Growing - which parks grew the most
 #
-# Data: park_data.RData (created by data_prep.R), which contains
+# Data: park_data.RData (created by dataprep.R), which contains
 #   - park_monthly: one row per park per month
 #   - park_yearly: one row per park per year
 #
