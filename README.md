@@ -2,7 +2,7 @@
 
 An interactive R Shiny app that explores whether America's National Parks are becoming overcrowded. It uses monthly visitation data for all 63 U.S. National Parks from 1979 to 2025 to look at how many people visit, where they go, and when they arrive.
 
-**[Open the live app](https://isabellehennessy-national-parks-visitation.share.connect.posit.cloud/)**
+**[Open the live app](https://isabellehennessy-national-parks-visitation.share.connect.posit.cloud/)** (runs in your browser, nothing to install)
 
 ## What's in the app
 
@@ -26,13 +26,7 @@ An interactive R Shiny app that explores whether America's National Parks are be
 - `park_monthly.csv`: cleaned monthly visits
 - `park_yearly.csv`: cleaned yearly visits
 
-The raw data files are too large for GitHub. You can download them from the links under Data sources. They're only needed to run `dataprep.R`, not the app.
-
-## Run it on your computer
-
-1. Download this repository (**Code > Download ZIP**) and unzip it.
-2. Open `app.R` in RStudio and install any packages loaded at the top.
-3. Click **Run App**.
+The raw data files are too large for GitHub. You can download them from the links under Data sources.
 
 ## Data sources
 
