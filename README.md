@@ -22,9 +22,10 @@ An interactive R Shiny app that explores whether America's National Parks are be
 ## Files
 
 - `app.R`: the Shiny app
-- `dataprep.R`: cleans the raw data and creates the two CSV files
-- `park_monthly.csv`: cleaned monthly visits
-- `park_yearly.csv`: cleaned yearly visits
+- `dataprep.R`: cleans the raw data and creates `park_data.RData`
+- `park_data.RData`: the cleaned monthly and yearly data the app loads
+- `park_monthly.csv`: the monthly data as a CSV
+- `park_yearly.csv`: the yearly data as a CSV
 
 The raw data files are too large for GitHub. You can download them from the links under Data sources.
 
